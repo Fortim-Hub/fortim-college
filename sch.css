@@ -1,0 +1,1373 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Poppins:ital,wght@0,400;0,700;0,800;0,900;1,800&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+input{
+    -webkit-appearance: none;
+    display: none;
+    visibility: hidden;
+}
+
+html,body{
+    width: 100%;
+    overflow-x: hidden;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+ul{
+    list-style-type: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+header{
+    background-color: #002B5B;
+    color:#FAFAF5 ;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+header .container{
+    margin: 0 2.5rem;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+header .container .portal .portal-button{
+    padding: 7px 15px ;
+    background-color: #002B5B;
+    color:#fff;
+    border: 2px solid #fff;
+    border-radius: 15px;
+    box-shadow: 1px 2px 5px #fff;
+    cursor: pointer;
+}
+
+header .container .portal .portal-button a{
+    color: #fff;
+    font-size: 15px;
+    font-family: "poppins", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+}
+
+header .container .portal .portal-button:hover{
+    text-decoration: underline;
+}
+
+
+.container .logo{
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+    font-weight: 900;
+    font-size: 20px;
+}
+
+.container .nav-menu .nav-bar{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.container .nav-menu .nav-bar .nav-list{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.container .nav-menu .nav-bar .nav-list i{
+    color: white;
+    font-weight: bolder;
+    font-size: 25px;
+    padding-right: 10px;
+    transition: 0.3s ease;
+}
+
+.container .nav-menu .nav-bar .nav-list:hover i,
+.container .nav-menu .nav-bar .nav-list:focus-visible i{
+    background-color: #fff;
+    color: #002B5B;
+    border-radius: 15px;
+    border: 2px solid #fff;
+    padding: 0.2rem ;
+
+}
+
+.container .nav-menu .nav-bar .nav-list:hover a,
+.container .nav-menu .nav-bar .nav-list:focus-visible a{
+    background-color: #fff;
+    color: #002B5B;
+    border-radius: 15px;
+    border: 2px solid #fff;
+    padding: 0.2rem ;
+}
+
+.container .nav-menu .nav-bar .nav-list a{
+    color: white;
+    font-family: "poppins", sans-serif;
+    font-style: normal;
+    transition: 0.3s ease;
+}
+
+.hero{
+    scroll-margin-top: 6rem;
+    height: 100vh;
+    background-image: url(../images/hero\ bg\ sch.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-top:150px;
+}
+
+.hero .hero-container{
+    margin:40px auto;
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.hero-container .details{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+}
+
+.hero-container .details {
+    text-align: center;
+}
+
+.hero-container .details .headline {
+    color: #002B5B;
+    font-weight: bolder;
+    font-size: 50px;
+    font-family: "Oswald", sans-serif;
+    text-shadow: 0 0 3px #1A1A1A;
+    padding-bottom: 15px;
+}
+
+.hero-container .details .sub-headline{
+    color: #1A1A1A;
+    font-weight: bold;
+    font-size: 30px;
+    font-family: "poppins", sans-serif;
+    padding-bottom: 20px;
+}
+
+.hero-container .details .buttons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.hero-container .details .buttons .Explore{
+    padding: 10px;
+    background-color: transparent;
+    color: #fff;
+    border: 3px solid #002B5B;
+    cursor: pointer;
+    border-radius: 12px;
+    font-family: 'Oswald',  serif;
+    font-size: 17px;
+    text-shadow: 1px 1px 4px #1A1A1A;
+    transition: 0.3s linear;
+}
+
+.hero-container .details .buttons .Enroll{
+    padding: 10px;
+    border:3px solid #fff;
+    background-color: #002B5B;
+    color: #fff;
+    border-radius: 12px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s linear;
+}
+
+.hero-container .details .buttons .Enroll:hover{
+    background-color: transparent;
+    color: #fff;
+    border: 3px solid #002B5B;
+    text-shadow: 1px 1px 4px #1A1A1A;
+}
+
+.hero-container .details .buttons .Explore:hover{
+    background-color: #002B5B;
+    color: #fff;
+    border: 3px solid #fff;
+}
+
+.highlight{
+    background-color: #eee9e9;
+    scroll-margin-top: 6rem;
+    height: 65vh;
+    padding: 50px 0 100px;
+    margin-bottom: 0;
+}
+
+.hightlight .high-container{
+    width: 100%;
+    padding: 20px;
+    display: flex;
+}
+
+.high-container .high-title{
+    text-align: center;
+    font-family:"Oswald", sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+    color: #002B5B;
+    padding: 1rem;
+}
+
+.high-container .high-title::after{
+    content: "";
+    width: 120px;
+    height: 4px;
+    background-color: #002B5B;
+    margin: 3px auto 0;
+    display: block;
+    border-radius: 20px;
+}
+
+.high-container .box{
+    margin-bottom: 0;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    
+}
+
+.high-container .box .box-item{
+    margin: 1rem;
+    border: #1A1A1A;
+    border-radius: 10px;
+    background-color: #002B5B;
+    color: #fff;
+    width: 20%;
+    max-width: 300px;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 10px #1A1A1A;
+}
+
+.high-container .box .box-item .box-title{
+    font-size: 20px;
+    font-family: "poppins", sans-serif;
+    text-align: center;
+    padding: 5px;
+    color: #fff;
+    font-weight: bold;
+    text-shadow: 1px 1px 3px #1A1A1A;
+}
+
+.high-container .box .box-item .box-paragraph{
+    text-align: center;
+    padding: 7px;
+    font-family: "oswald", sans-serif;
+}
+
+.about-section{
+    background-color: #002B5B;
+    height: 100vh;
+    padding: 50px 0 100px;
+}
+
+.about-section .about-container{
+     width: 100%;
+    padding: 40px;
+}
+
+.about-container .flx-cont{
+    display: flex;
+    justify-content: space-between;
+}
+
+.about-container .flx-cont .about-details{
+    padding-top: 30px;
+}
+
+.about-details .sub-heading{
+    color: #fff;
+    font-family: "Oswald", sans-serif;
+    font-weight: bolder;
+    font-size: 30px;
+    max-width: 70%;
+    padding-bottom: 30px;
+
+}
+
+.about-details .about-paragraph{
+    width: 70%;
+    line-height: 40px;
+    font-size: 20px;
+    color: #fff;
+    font-family: "poppins", sans-serif;
+}
+
+.about-container .flx-cont .wrapper{
+    margin-right: 30px;
+    text-align: center;
+}
+
+.about-container .flx-cont .wrapper .img-wrap{
+    object-fit: contain;
+    aspect-ratio: 1;
+    width: 450px;
+    height: 450px;
+}
+
+.about-container .heading{
+    text-align: center;
+    font-family:"Oswald", sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+    color: #fff;
+    padding: 1rem;
+}
+
+.about-container .heading::after{
+    content: "";
+    width: 120px;
+    height: 4px;
+    background-color: #fff;
+    margin: 3px auto 0;
+    display: block;
+    border-radius: 20px;
+}
+
+.cont-cont .cont-title{
+    text-align: center;
+    font-family:"Oswald", sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+    color: #002B5B;
+    padding: 1rem;
+}
+
+.cont-cont .cont-title::after{
+    content: "";
+    width: 90px;
+    height: 4px;
+    background-color: #002B5B;
+    margin: 3px auto 0;
+    display: block;
+    border-radius: 20px;
+}
+
+.contact-section{
+    scroll-margin-top: 7rem;
+}
+
+.cont-cont{
+    margin: 2rem;
+    scroll-margin-top: 2rem;
+}
+
+.cont-cont .details{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 3rem;
+}
+
+.details .cont-ul{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.details .cont-ul .cont-item i{
+    padding-right: 10px;
+    color: #002B5B;
+    font-weight: bolder;
+}
+
+.details .cont-ul .cont-item {
+    color: #002B5B;
+    font-family: "poppins", sans-serif;
+    font-size: 15px;
+    max-width: 100%;
+}
+
+.details .cont-ul .cont-item a{
+    color: #002B5B;
+    text-decoration: none;
+}
+
+.cont-cont .details  .form{
+    max-width: 70%;
+    display: block;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.cont-cont .details  .form p{
+    margin-bottom: 15px;
+}
+
+.cont-cont .details  .form p .passport-input{
+    padding: 12px;
+}
+
+.cont-cont .details  .form label{
+    display: block;
+    font-family: "poppins", sans-serif;
+    font-size: 20px;
+
+}
+.cont-cont .details  .form input{
+    margin-top: 5px;
+    display: inline-block;
+    visibility: visible;
+    opacity: 1;
+    width: 100%;
+    height: 50px;
+    border-radius: 20px;
+    outline: none;
+    padding: 10px;
+    border: 2px double #002B5B;
+     box-shadow: 0 0 7px #1A1A1A;
+    transition: 0.2s linear;
+}
+
+.cont-cont .details  .form input:hover{
+    background-color: #1A1A1A;
+    border: 4px solid #002B5B;
+    color: #fff;
+}
+
+.cont-cont .details  .form textarea{
+    margin-top: 5px;
+    width: 100%;
+    height: 100px;
+    border-radius: 20px;
+    outline: none;
+    padding: 10px;
+    border: 2px double #002B5B;
+     box-shadow: 0 0 7px #1A1A1A;
+    transition: 0.2s linear;
+}
+
+.cont-cont .details  .form textarea:hover{
+    background-color: #1A1A1A;
+    border: 4px solid #002B5B;
+    color: #fff;
+}
+
+.cont-cont .details  .form .butt{
+    padding: 10px;
+    background-color: #002B5B;
+    color: #fff;
+    font-family: "Oswald", sans-serif;
+    font-size: 17px;
+    text-align: center;
+    width: 100%;
+    cursor: pointer;
+    border: 2px solid #1A1A1A;
+    outline: none;
+    border-radius: 10px;
+    transition: 0.3s linear;
+}
+
+.cont-cont .details  .form .butt:hover{
+    background-color: #1A1A1A;
+    color: #fff;
+    border-color: #fff;
+    box-shadow: 0 0 7px #1A1A1A;
+}
+
+.footer-section{
+    background-color: #1A1A1A;
+    color: #FAFAF5;
+    padding: 15px;
+    position: sticky;
+    bottom: 0;
+    font-family: "Oswald", sans-serif;
+}
+
+.footer-section .foot-details{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width:800px) and (min-width:601px) {
+    header .container{
+    margin: 0 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding: 1rem;
+}
+
+.hero{
+    height: 100vh;
+    background-image: url(../images/hero\ bg\ sch.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-top:100px;
+}
+
+    .container .logo{
+    color: #fff;
+    font-family: "Oswald", sans-serif;
+    font-weight: 900;
+    font-size: 15px;
+    margin-left: -55px;
+}
+
+header .container .portal .portal-button{
+    padding: 7px 15px ;
+    background-color: #002B5B;
+    color:#fff;
+    border: 2px solid #fff;
+    border-radius: 15px;
+    box-shadow: 1px 2px 5px #fff;
+    cursor: pointer;
+    margin-left: 40px;
+}
+.container .nav-menu .nav-bar{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.container .nav-menu .nav-bar .nav-list{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.container .nav-menu .nav-bar .nav-list i{
+    color: white;
+    font-weight: bolder;
+    font-size: 15px;
+    padding-right: 10px;
+    transition: 0.3s ease;
+}
+
+.highlight{
+    display: flex;
+    flex-wrap: wrap;
+    height: 100vh;
+}
+
+.about-container{
+    height: 100vh;
+}
+
+.about-container .flx-cont{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column-reverse;
+}
+
+
+.about-details .sub-heading{
+    color: #fff;
+    font-family: "Oswald", sans-serif;
+    font-weight: bolder;
+    font-size: 20px;
+    max-width: 70%;
+    text-align: center;
+    padding-bottom: 20px;
+    margin: 0 auto;
+    padding-top: 0.2rem;
+
+}
+
+.about-details .about-paragraph{
+    width: 100%;
+    line-height: normal;
+    font-size: 11px;
+    color: #fff;
+    text-align: center;
+    font-family: "poppins", sans-serif;
+}
+
+.about-container .flx-cont .wrapper{
+    margin: auto 0;
+    margin-right: 30px;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+.about-container .flx-cont .wrapper .img-wrap{
+    object-fit: contain;
+    aspect-ratio: 1;
+    width: 300px;
+    height: 300px;
+}
+
+
+
+
+
+}
+
+@media screen and (max-width:465px) {
+    header .container{
+    margin: 0 0.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+    .container .logo{
+    color: #fff;
+    font-family: "Oswald", sans-serif;
+    font-weight: 900;
+    font-size: 9px;
+    margin-left: -10px;
+}
+
+.slide{
+    width: 200px;
+    line-height: 4rem;
+    position: absolute;
+    background-color: #002B5B;
+    text-align: center;
+    padding: 1rem;
+    top: 48px;
+    right: 0px;
+    transform: translate(200px);
+    transition: 0.2s linear 0.3s;
+}
+
+.toggle{
+    background-color: #002B5B;
+    box-shadow: 0 0 5px white;
+    position: relative;
+    border: 1px solid white;
+    left:70px;
+    width: 30px;
+    height: 30px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.toggle .com{
+    z-index: 1;
+    width: 24px;
+    height: 3px;
+    position: absolute;
+    background-color: #fff;
+    border-radius: 10px;
+}
+
+.toggle .line1{
+    top: 6px;
+    right: 2px;
+}
+.toggle .line2{
+    top: 13px;
+    right: 2px;
+}
+.toggle .line3{
+    top: 20px;
+    right: 2px;
+}
+
+input:checked ~ .toggle .line1{
+    top: 12px;
+    transform: rotate(45deg);
+}
+
+input:checked ~ .toggle .line3{
+    top: 12px;
+    transform: rotate(-45deg);
+}
+
+input:checked ~ .toggle .line2{
+    top: 12px;
+    transform: rotate(45deg);
+    display: none;
+}
+
+input:checked ~ .slide{
+    transform: translate(0);
+}
+
+ul li{
+    display: block;
+}
+
+ul li a{
+    display: block;
+}
+
+input{
+    display: none;
+    visibility: hidden;
+    -webkit-appearance: none;
+}
+
+
+header .container .portal .portal-button{
+    position: absolute;
+    z-index: 1;
+    top: 6px;
+    left: 120px;
+    padding: 4px;
+    background-color: #002B5B;
+    color:#fff;
+    border: 2px solid #fff;
+    border-radius: 15px;
+    box-shadow: 1px 2px 5px #fff;
+    cursor: pointer;
+    margin-left: 35px;
+}
+.container .nav-menu .nav-bar{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.container .nav-menu .nav-bar .nav-list{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.container .nav-menu .nav-bar .nav-list i{
+    color: white;
+    font-weight: bolder;
+    font-size: 15px;
+    padding-right: 10px;
+    transition: 0.3s ease;
+}
+
+.hero{
+    height: 100vh;
+    background-image: url(../images/hero\ bg\ sch.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-top:80px;
+}
+
+.hero .hero-container{
+    margin:20px auto;
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.hero-container .details{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+}
+
+.hero-container .details {
+    text-align: center;
+}
+
+.hero-container .details .headline {
+    color: #002B5B;
+    font-weight: bolder;
+    font-size: 30px;
+    font-family: "Oswald", sans-serif;
+    text-shadow: 0 0 3px #1A1A1A;
+    padding-bottom: 15px;
+}
+
+.hero-container .details .sub-headline{
+    color: #1A1A1A;
+    font-weight: bold;
+    font-size: 15px;
+    font-family: "poppins", sans-serif;
+    padding-bottom: 30px;
+    text-shadow: 0 0 4px #fff;
+}
+
+
+.high-container .box{
+    margin-bottom: 0;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    flex-direction: column;
+   
+}
+
+.highlight{
+    height: 100vh;
+    margin-bottom: 10px;
+}
+
+.high-container .box .box-item{
+    flex-direction: column;
+    margin: 0.5rem;
+    margin-left: 0.7rem;
+    border: #1A1A1A;
+    border-radius: 10px;
+    background-color: #002B5B;
+    color: #fff;
+    width: 100%;
+    max-width: 300px;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 10px #1A1A1A;
+}
+
+
+.about-container{
+    height: 100vh;
+    
+}
+
+.about-container .flx-cont{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column-reverse;
+}
+
+.about-container .heading{
+    padding-top: 0.2rem;
+}
+
+.about-details .sub-heading{
+    color: #fff;
+    font-family: "Oswald", sans-serif;
+    font-weight: bolder;
+    font-size: 17px;
+    max-width: 100%;
+    text-align: center;
+    padding-bottom: 10px;
+    margin: 0 auto;
+    padding-top: -10px;
+
+}
+
+.about-container{
+    margin-top: -50px;
+}
+
+.about-details .about-paragraph{
+    width: 100%;
+    line-height: 18px;
+    font-size: 10.5px;
+    color: #fff;
+    text-align: center;
+    padding-top: 0;
+    font-family: "poppins", sans-serif;
+}
+
+.about-container .flx-cont .wrapper{
+    margin: auto 0;
+    margin-right: 30px;
+    text-align: center;
+}
+
+.about-container .flx-cont .wrapper .img-wrap{
+    object-fit: contain;
+    aspect-ratio: 1;
+    width: 150px;
+    height:150px;
+}
+
+
+.cont-cont .details{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 3rem;
+    flex-direction: column;
+}
+
+.details .cont-ul{
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.details .cont-ul .cont-item i{
+    padding-right: 10px;
+    color: #002B5B;
+    font-weight: bolder;
+}
+
+.details .cont-ul .cont-item {
+    color: #002B5B;
+    font-family: "poppins", sans-serif;
+    font-size: 15px;
+    max-width: 100%;
+}
+
+.details .cont-ul .cont-item a{
+    color: #002B5B;
+    text-decoration: none;
+}
+
+.cont-cont .details  .form{
+    max-width: 70%;
+    display: block;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.cont-cont .details  .form p{
+    margin-bottom: 15px;
+}
+
+.cont-cont .details  .form p .passport-input{
+    padding: 12px;
+}
+
+.cont-cont .details  .form label{
+    display: block;
+    font-family: "poppins", sans-serif;
+    font-size: 20px;
+
+}
+.cont-cont .details  .form input,textarea,.butt{
+    min-width: 260px;
+    margin-left: -40px;
+   
+}
+
+.cont-cont .details  .form input:hover{
+    background-color: #1A1A1A;
+    border: 4px solid #002B5B;
+    color: #fff;
+}
+
+.cont-cont .details  .form textarea{
+    margin-top: 5px;
+    width: 100%;
+    height: 100px;
+    border-radius: 20px;
+    outline: none;
+    padding: 10px;
+    border: 2px double #002B5B;
+     box-shadow: 0 0 7px #1A1A1A;
+    transition: 0.2s linear;
+}
+
+.cont-cont .details  .form textarea:hover{
+    background-color: #1A1A1A;
+    border: 4px solid #002B5B;
+    color: #fff;
+}
+
+.cont-cont .details  .form .butt{
+    padding: 10px;
+    background-color: #002B5B;
+    color: #fff;
+    font-family: "Oswald", sans-serif;
+    font-size: 17px;
+    text-align: center;
+    width: 100%;
+    cursor: pointer;
+    border: 2px solid #1A1A1A;
+    outline: none;
+    border-radius: 10px;
+    transition: 0.3s linear;
+}
+
+.footer-section .foot-details{
+    font-size: 10px;
+}
+
+}
+@media screen and (max-width:600px) and (min-width:466px) {  
+    header .container{
+    margin: 0 0.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+    .container .logo{
+    color: #fff;
+    font-family: "Oswald", sans-serif;
+    font-weight: 900;
+    font-size: 15px;
+    margin-left: -10px;
+}
+
+.slide{
+    width: 200px;
+    line-height: 4rem;
+    position: absolute;
+    background-color: #002B5B;
+    text-align: center;
+    padding: 1rem;
+    top: 60px;
+    right: 0px;
+    transform: translate(200px);
+    transition: 0.2s linear 0.3s;
+}
+
+.toggle{
+    background-color: #002B5B;
+    box-shadow: 0 0 5px white;
+    position: relative;
+    border: 1px solid white;
+    left:130px;
+    width: 30px;
+    height: 30px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.toggle .com{
+    z-index: 1;
+    width: 24px;
+    height: 3px;
+    position: absolute;
+    background-color: #fff;
+    border-radius: 10px;
+}
+
+.toggle .line1{
+    top: 6px;
+    right: 2px;
+}
+.toggle .line2{
+    top: 13px;
+    right: 2px;
+}
+.toggle .line3{
+    top: 20px;
+    right: 2px;
+}
+
+input:checked ~ .toggle .line1{
+    top: 12px;
+    transform: rotate(45deg);
+}
+
+input:checked ~ .toggle .line3{
+    top: 12px;
+    transform: rotate(-45deg);
+}
+
+input:checked ~ .toggle .line2{
+    top: 12px;
+    transform: rotate(45deg);
+    display: none;
+}
+
+input:checked ~ .slide{
+    transform: translate(0);
+}
+
+ul li{
+    display: block;
+}
+
+ul li a{
+    display: block;
+}
+
+input{
+    display: none;
+    visibility: hidden;
+    -webkit-appearance: none;
+}
+
+
+header .container .portal .portal-button{
+    position: absolute;
+    z-index: 1;
+    top: 10px;
+    left: 270px;
+    padding: 7px 15px ;
+    background-color: #002B5B;
+    color:#fff;
+    border: 2px solid #fff;
+    border-radius: 15px;
+    box-shadow: 1px 2px 5px #fff;
+    cursor: pointer;
+    margin-left: 40px;
+}
+.container .nav-menu .nav-bar{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.container .nav-menu .nav-bar .nav-list{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.container .nav-menu .nav-bar .nav-list i{
+    color: white;
+    font-weight: bolder;
+    font-size: 15px;
+    padding-right: 10px;
+    transition: 0.3s ease;
+}
+
+.hero{
+    height: 100vh;
+    background-image: url(../images/hero\ bg\ sch.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-top:120px;
+}
+
+.hero .hero-container{
+    margin:20px auto;
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.hero-container .details{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+}
+
+.hero-container .details {
+    text-align: center;
+}
+
+.hero-container .details .headline {
+    color: #002B5B;
+    font-weight: bolder;
+    font-size: 50px;
+    font-family: "Oswald", sans-serif;
+    text-shadow: 0 0 3px #1A1A1A;
+    padding-bottom: 15px;
+}
+
+.hero-container .details .sub-headline{
+    color: #1A1A1A;
+    font-weight: bold;
+    font-size: 17px;
+    font-family: "poppins", sans-serif;
+    padding-bottom: 40px;
+    text-shadow: 0 0 4px #fff;
+}
+
+.high-container .box{
+    margin-bottom: 0;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    
+}
+
+.highlight{
+    height: 100vh;
+}
+
+.high-container .box .box-item{
+    margin: 1rem auto;
+    border: #1A1A1A;
+    border-radius: 10px;
+    background-color: #002B5B;
+    color: #fff;
+    width: 100%;
+    max-width: 300px;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 10px #1A1A1A;
+}
+
+.about-container{
+    height: 100vh;
+}
+
+.about-container .flx-cont{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column-reverse;
+}
+
+
+.about-details .sub-heading{
+    color: #fff;
+    font-family: "Oswald", sans-serif;
+    font-weight: bolder;
+    font-size: 20px;
+    max-width: 70%;
+    text-align: center;
+    padding-bottom: 30px;
+    margin: 0 auto;
+    padding-top: 1.5rem;
+
+}
+
+.about-details .about-paragraph{
+    width: 100%;
+    line-height: normal;
+    font-size: 12px;
+    color: #fff;
+    text-align: center;
+    font-family: "poppins", sans-serif;
+}
+
+.about-container .flx-cont .wrapper{
+    margin: auto 0;
+    margin-right: 30px;
+    text-align: center;
+}
+
+.about-container .flx-cont .wrapper .img-wrap{
+    object-fit: contain;
+    aspect-ratio: 1;
+    width: 250px;
+    height: 250px;
+}
+
+
+.cont-cont .details{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 3rem;
+}
+
+.details .cont-ul{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+.details .cont-ul .cont-item i{
+    padding-right: 10px;
+    color: #002B5B;
+    font-weight: bolder;
+}
+
+.details .cont-ul .cont-item {
+    color: #002B5B;
+    font-family: "poppins", sans-serif;
+    font-size: 15px;
+    max-width: 100%;
+}
+
+.details .cont-ul .cont-item a{
+    color: #002B5B;
+    text-decoration: none;
+}
+
+.cont-cont .details  .form{
+    max-width: 70%;
+    display: block;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.cont-cont .details  .form p{
+    margin-bottom: 15px;
+}
+
+.cont-cont .details  .form p .passport-input{
+    padding: 12px;
+}
+
+.cont-cont .details  .form label{
+    display: block;
+    font-family: "poppins", sans-serif;
+    font-size: 20px;
+
+}
+
+.cont-cont .details  .form input:hover{
+    background-color: #1A1A1A;
+    border: 4px solid #002B5B;
+    color: #fff;
+}
+
+.cont-cont .details  .form textarea{
+    margin-top: 5px;
+    width: 100%;
+    height: 100px;
+    border-radius: 20px;
+    outline: none;
+    padding: 10px;
+    border: 2px double #002B5B;
+     box-shadow: 0 0 7px #1A1A1A;
+    transition: 0.2s linear;
+}
+
+.cont-cont .details  .form textarea:hover{
+    background-color: #1A1A1A;
+    border: 4px solid #002B5B;
+    color: #fff;
+}
+
+.cont-cont .details  .form .butt{
+    padding: 10px;
+    background-color: #002B5B;
+    color: #fff;
+    font-family: "Oswald", sans-serif;
+    font-size: 17px;
+    text-align: center;
+    width: 100%;
+    cursor: pointer;
+    border: 2px solid #1A1A1A;
+    outline: none;
+    border-radius: 10px;
+    transition: 0.3s linear;
+}
+
+
+}
